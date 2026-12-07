@@ -140,6 +140,8 @@ h3 { font-size: 1.32rem; font-weight: 600; line-height: 1.3; letter-spacing: -.0
 .skill-groups dt { font-size: .875rem; font-weight: 600; color: var(--muted); }
 .skill-groups dd { margin-top: .15rem; }
 .contact-actions { align-self: center; }
+.contact-email { width: fit-content; max-width: 100%; margin-top: .65rem; flex-direction: column; align-items: flex-start; gap: .15rem; }
+.email-address { font-weight: 400; overflow-wrap: anywhere; }
 footer { border-top: 1px solid var(--night-line); }
 .footer-inner { justify-content: space-between; gap: 1rem; padding-block: 1.5rem; }
 .footer-inner > a:last-child { font-size: .9rem; text-decoration: underline; text-underline-offset: .25em; }

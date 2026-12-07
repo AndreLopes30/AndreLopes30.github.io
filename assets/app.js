@@ -92,6 +92,7 @@
       letsTalk: "Let’s talk",
       contactLinkedIn: "Send a message on LinkedIn",
       contactGitHub: "View GitHub profile",
+      contactEmail: "Send an email",
       back: "Back to top"
     }
   };

@@ -92,6 +92,7 @@
       letsTalk: "Let’s talk",
       contactLinkedIn: "Send a message on LinkedIn",
       contactGitHub: "View GitHub profile",
+      downloadCV: "Download CV (PDF)",
       contactEmail: "Send an email",
       back: "Back to top"
     }

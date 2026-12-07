@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 180" fill="none" stroke="#638170" stroke-linejoin="round">
+  <defs><g id="sheet"><rect width="100" height="66" rx="3" fill="#e9f1e9"/><path d="M0 17h100"/><circle cx="9" cy="9" r="2" fill="#829a8c"/><path d="M12 30h34m-34 9h67m-67 9h51" stroke="#99b2a1"/></g></defs>
+  <g transform="matrix(.95 -.23 .38 .8 44 59)"><g stroke-dasharray="3 5" opacity=".5"><path d="M-10 15h450M-15 120h450M100-20v190m170-190v190"/></g>
+  <path d="M114 70h42v-35h60m-60 35v62h117" stroke-width="2"/>
+  <use href="#sheet" x="20" y="41"/><use href="#sheet" x="211" y="2"/><use href="#sheet" x="268" y="101"/>
+  <g fill="#7c9584"><circle cx="156" cy="70" r="3"/><circle cx="120" cy="70" r="3"/><circle cx="211" cy="35" r="3"/><circle cx="268" cy="132" r="3"/></g></g>
+</svg>

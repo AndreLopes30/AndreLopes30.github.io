@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M23 0H0V23" stroke="#9d81bc" stroke-opacity=".15" stroke-width=".7"/></pattern>
+    <radialGradient id="fade"><stop offset="45%" stop-color="white"/><stop offset="100%" stop-color="black"/></radialGradient>
+    <mask id="edge"><rect width="560" height="420" fill="url(#fade)"/></mask>
+    <pattern id="small-grid" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0V12" stroke="#a68ccd" stroke-width=".55" opacity=".7"/></pattern>
+    <pattern id="vents" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M1 0V7" stroke="#b296d0" stroke-width="1.2"/></pattern>
+    <g id="board">
+      <path d="m280 26 148 72-148 72-148-72z" fill="#372b47" stroke="#ba99dc"/>
+      <path d="m132 98 148 72v12l-148-72z" fill="#2b2338" stroke="#a68bc2"/>
+      <path d="m280 170 148-72v12l-148 72z" fill="#4a385d" stroke="#b496cc"/>
+      <path d="m138 105 136 66m12 0 135-65" stroke="#7b648e"/>
+      <g transform="matrix(.92 .448 -.92 .448 280 26)">
+        <rect x="5" y="5" width="151" height="151" rx="1" fill="url(#small-grid)" stroke="#a68ccd" stroke-width=".8"/>
+        <g fill="#d3bce9"><circle cx="10" cy="10" r="2"/><circle cx="151" cy="10" r="2"/><circle cx="10" cy="151" r="2"/><circle cx="151" cy="151" r="2"/></g>
+      </g>
+    </g>
+    <g id="cross" stroke="#766580" stroke-width=".9"><path d="M-4 0h8M0-4v8"/></g>
+    <g id="trace" stroke="#b39aca" stroke-width="1.15"><path d="M2 7h17l8 8h22M2 13h15l8 8h24M2 19h12l8 8h27"/><g fill="#d4b9e7"><circle cx="49" cy="15" r="1.5"/><circle cx="49" cy="21" r="1.5"/><circle cx="49" cy="27" r="1.5"/></g></g>
+  </defs>
+  <rect width="560" height="420" fill="url(#grid)" mask="url(#edge)"/>
+  <g><use href="#cross" x="69" y="43"/><use href="#cross" x="498" y="43"/><use href="#cross" x="69" y="378"/><use href="#cross" x="498" y="378"/></g>
+  <path d="m124 305 156 77 156-77-156-76z" stroke="#5b4c6b" stroke-dasharray="3 5"/>
+  <use href="#board" y="182"/>
+  <g transform="matrix(.92 .448 -.92 .448 280 208)" stroke="#bca3d5">
+    <rect x="20" y="22" width="119" height="116" fill="#33283e"/>
+    <rect x="24" y="26" width="48" height="108" fill="url(#vents)"/>
+    <rect x="81" y="26" width="54" height="108" fill="url(#vents)"/>
+  </g>
+  <g stroke="#ac8ec5" stroke-dasharray="3 4" opacity=".75"><path d="M132 112v161m148-91v164m148-234v161M280 37v177"/></g>
+  <use href="#board" y="92"/>
+  <path d="m132 192 148 72 148-72v4l-148 72-148-72z" fill="#ff9e70" stroke="#ffc09d" stroke-width=".75"/>
+  <g transform="matrix(.92 .448 -.92 .448 280 118)">
+    <g stroke="#d7badf" stroke-width="1.4"><use href="#trace" x="10" y="29"/><use href="#trace" x="16" y="70"/><use href="#trace" x="74" y="90"/>
+      <path d="M18 113h14l9-9h35l12 12h41M79 17v23l15 15h43M83 17v21l13 13h41"/>
+    </g>
+    <g stroke="#e6b39f" fill="#786077"><rect x="62" y="50" width="32" height="33"/><rect x="67" y="55" width="22" height="23"/></g>
+  </g>
+  <use href="#board"/>
+  <g transform="matrix(.92 .448 -.92 .448 280 26)">
+    <path d="M26 35h18l9 9h51l11-11h21M20 115h28l13-13h46l12 12h19M19 120h31l13-13h43l12 12h20" stroke="#b99ad4"/>
+    <use href="#trace" x="92" y="57"/><use href="#trace" x="14" y="66"/>
+  </g>
+  <path d="m280 45 79 38-79 39-79-39z" fill="#746080" stroke="#debfec"/>
+  <path d="m201 83 79 39v13l-79-39z" fill="#514059" stroke="#d1b4e1"/>
+  <path d="m280 122 79-39v13l-79 39z" fill="#655071" stroke="#d1b4e1"/>
+  <path d="m280 50 68 33-68 34-68-34z" stroke="#bea3ce"/>
+  <g transform="matrix(1 .485 -1 .485 282 62)" stroke="#ffbd96" stroke-width="3.5"><path d="m15 11-10 10 10 10m23-20 10 10-10 10m-8-25-9 30"/></g>
+  <g stroke-width="1"><path d="m359 85 27-16h78" stroke="#b19ac4"/><path d="M143 199h-35l-20 16H17" stroke="#f2a475"/><path d="m383 314 40 21h82" stroke="#af98be"/></g>
+  <g fill="#f5b28f"><circle cx="359" cy="85" r="2.8"/><circle cx="143" cy="199" r="2.8"/><circle cx="383" cy="314" r="2.8"/></g>
+</svg>

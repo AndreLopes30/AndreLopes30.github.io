@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Uma aplicação de pedidos que registra notificações sem duplicá-las quando o Kafka reentrega um evento." data-content-en="An order processing system that records each notification once, even if Kafka redelivers the event.">
+  <title>OrderFlow — Estudo de caso | André Ferreira</title>
+  <link rel="canonical" href="https://andrelopes30.github.io/projetos/orderflow.html">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Portfólio de André Ferreira">
+  <meta property="og:title" content="OrderFlow — Estudo de caso | André Ferreira">
+  <meta property="og:description" content="Uma aplicação de pedidos que registra notificações sem duplicá-las quando o Kafka reentrega um evento.">
+  <meta property="og:url" content="https://andrelopes30.github.io/projetos/orderflow.html">
+  <meta property="og:image" content="https://andrelopes30.github.io/assets/social.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="André Ferreira — backend, sistemas e integrações.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image:alt" content="André Ferreira — backend, sistemas e integrações.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://andrelopes30.github.io/projetos/orderflow.html",
+        "url": "https://andrelopes30.github.io/projetos/orderflow.html",
+        "name": "OrderFlow — Estudo de caso | André Ferreira",
+        "description": "Uma aplicação de pedidos que registra notificações sem duplicá-las quando o Kafka reentrega um evento.",
+        "inLanguage": "pt-BR",
+        "isPartOf": {
+          "@id": "https://andrelopes30.github.io/#site"
+        },
+        "mainEntity": {
+          "@id": "https://andrelopes30.github.io/projetos/orderflow.html#codigo"
+        }
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "@id": "https://andrelopes30.github.io/projetos/orderflow.html#codigo",
+        "name": "OrderFlow",
+        "description": "Uma aplicação de pedidos que registra notificações sem duplicá-las quando o Kafka reentrega um evento.",
+        "codeRepository": "https://github.com/AndreLopes30/orderflow-platform",
+        "author": {
+          "@id": "https://andrelopes30.github.io/#andre",
+          "@type": "Person",
+          "name": "André Ferreira"
+        },
+        "programmingLanguage": "Java"
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script src="../assets/app.js" defer></script>
+</head>
+<body id="topo" data-title-en="OrderFlow — Case study | André Ferreira">
+  <a class="skip" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20 15a8.6 8.6 0 0 1-11-11A9 9 0 1 0 20 15z"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  </svg>
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <a href="../index.html" class="brand"><b aria-hidden="true">af<span>.</span></b><span class="brand-text">André Ferreira</span></a>
+      <nav id="nav" aria-label="Menu principal">
+        <a href="../index.html#experiencia" data-i18n="experience">Experiência</a>
+        <a href="../index.html#projetos" data-i18n="projects">Projetos</a>
+        <a href="../index.html#sobre" data-i18n="about">Sobre</a>
+        <a href="../index.html#contato" data-i18n="contact">Contato</a>
+      </nav>
+      <div class="controls" hidden>
+        <button id="language" type="button" aria-label="PT — Switch to English"><svg class="icon" aria-hidden="true"><use href="#globe"/></svg><span>PT</span></button>
+        <button id="theme" type="button" aria-label="Ativar tema escuro"><svg class="icon" aria-hidden="true"><use href="#moon"/></svg></button>
+        <button id="menu-toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg class="icon" aria-hidden="true"><use href="#menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="conteudo" tabindex="-1">
+    <article>
+      <header class="hero case-hero">
+        <div class="wrap">
+          <a class="return-link" href="../index.html#projetos" data-en="Back to projects">Voltar aos projetos</a>
+          <p class="kicker"><i></i><span data-en="Personal project · Case study">Projeto pessoal · Estudo de caso</span></p>
+          <h1>OrderFlow</h1>
+          <p class="intro" data-en="An order processing system that records each notification once, even if Kafka redelivers the event.">Uma aplicação de pedidos que registra notificações sem duplicá-las quando o Kafka reentrega um evento.</p>
+          <p class="case-stack">Java · Spring Boot · Apache Kafka · PostgreSQL</p>
+          <a class="button primary" href="https://github.com/AndreLopes30/orderflow-platform" data-en="View source on GitHub">Ver código no GitHub</a>
+        </div>
+      </header>
+      <div class="wrap case-reading">
+        <nav class="case-index" aria-labelledby="case-index-title">
+          <span class="sr-only" id="case-index-title" data-en="In this case study">Neste estudo de caso</span>
+          <a href="#arquitetura" data-en="Architecture">Arquitetura</a>
+          <a href="#decisoes" data-en="Technical decisions">Decisões técnicas</a>
+          <a href="#evidencias" data-en="Source code">Código-fonte</a>
+        </nav>
+        <section class="case-section">
+          <h2 data-en="The problem">O problema</h2>
+          <p data-en="When the system receives an order, it saves it and publishes an event for the notification service. If processing stops after the first step, the order can be saved without its event ever being published.">Ao receber um pedido, o sistema precisa gravá-lo e publicar um evento para o serviço de notificações. Uma interrupção entre essas operações pode deixar o pedido salvo sem que o evento seja publicado.</p>
+        </section>
+        <section class="case-section" id="arquitetura">
+          <h2 data-en="Solution and flow">Solução e fluxo</h2>
+          <div class="architecture">
+            <p data-en="The order service stores the order and its pending event in one PostgreSQL transaction. A publisher reads the outbox, sends the event to Kafka and marks it as published. A second service consumes the message and stores the notification in its own database.">O serviço de pedidos grava o pedido e o evento pendente na mesma transação PostgreSQL. Um publicador lê a Outbox, envia o evento ao Kafka e marca a publicação. O segundo serviço consome a mensagem e grava a notificação no próprio banco.</p>
+            <svg role="img" aria-labelledby="flow-title" aria-describedby="flow-desc" focusable="false" viewBox="0 0 260 264" class="flow-chart">
+              <title id="flow-title" data-en="Order and notification flow">Fluxo de pedidos e notificações</title>
+              <desc id="flow-desc" data-en="The order and event are stored in PostgreSQL. The publisher sends the event to Kafka, which delivers it to the notification service.">O pedido e o evento são gravados no PostgreSQL. O publicador envia o evento ao Kafka, que o entrega ao serviço de notificações.</desc>
+              <rect x="12" y="5" width="236" height="36" rx="4"/>
+              <text x="130" y="28">order-service</text>
+              <path d="M130 42v14m-4-4 4 4 4-4"/>
+              <rect x="12" y="59" width="236" height="36" rx="4"/>
+              <text x="130" y="82">PostgreSQL / outbox</text>
+              <path d="M130 96v14m-4-4 4 4 4-4"/>
+              <rect x="12" y="113" width="236" height="36" rx="4"/>
+              <text x="130" y="136">OutboxPublisher</text>
+              <path d="M130 150v14m-4-4 4 4 4-4"/>
+              <rect x="12" y="167" width="236" height="36" rx="4"/>
+              <text x="130" y="190">Kafka</text>
+              <path d="M130 204v14m-4-4 4 4 4-4"/>
+              <rect x="12" y="221" width="236" height="36" rx="4"/>
+              <text x="130" y="244">notification-service</text>
+            </svg>
+          </div>
+        </section>
+        <section class="case-section" id="decisoes">
+          <h2 data-en="Technical decisions">Decisões técnicas</h2>
+          <p data-en="If Kafka acknowledges the send but the publisher stops before updating the outbox, the event can arrive twice. The consumer claims the event ID in the same transaction as the notification. A repeated ID does not create another notification. Recoverable failures go through retry topics. A dead-letter topic receives events that exhaust their attempts.">Se o Kafka confirmar o envio e o publicador parar antes de atualizar a Outbox, o evento pode chegar duas vezes. O consumidor registra o identificador do evento na mesma transação da notificação. Uma reentrega com o mesmo identificador não cria outra notificação. Falhas recuperáveis passam por novas tentativas; o tópico de mensagens mortas recebe eventos que esgotam essas tentativas.</p>
+        </section>
+        <section class="case-section">
+          <h2 data-en="Test strategy">Estratégia de testes</h2>
+          <p data-en="Tests cover the publisher, consumer and duplicate handling. Integration tests use Testcontainers with Kafka, PostgreSQL and Redis. CI includes Maven verification and a Docker Compose smoke test.">Há testes do publicador, do consumidor e da regra de duplicidade. Os testes de integração usam Testcontainers com Kafka, PostgreSQL e Redis. O workflow de CI inclui verificação Maven e um smoke test via Docker Compose.</p>
+        </section>
+        <section class="case-section">
+          <h2 data-en="Implementation boundaries">Limites da implementação</h2>
+          <p data-en="The notification provider is simulated. The sent record demonstrates event processing. Email or SMS delivery to a recipient is outside the scope of this study.">O provedor de notificações é simulado. O registro de envio demonstra o processamento do evento; a entrega de e-mail ou SMS a um destinatário está fora do estudo.</p>
+        </section>
+        <section class="case-section" id="evidencias">
+          <h2 data-en="Source evidence">Evidências no código</h2>
+          <ul class="source-list">
+            <li><a href="https://github.com/AndreLopes30/orderflow-platform/blob/fc7ee1ed3b1f4a3f315f8be1dad9ecd7df823f3f/order-service/src/main/java/com/github/orderflow/order/application/OrderCommandService.java"><code>OrderCommandService.java</code></a></li>
+            <li><a href="https://github.com/AndreLopes30/orderflow-platform/blob/fc7ee1ed3b1f4a3f315f8be1dad9ecd7df823f3f/order-service/src/main/java/com/github/orderflow/order/outbox/OutboxPublisher.java"><code>OutboxPublisher.java</code></a></li>
+            <li><a href="https://github.com/AndreLopes30/orderflow-platform/blob/fc7ee1ed3b1f4a3f315f8be1dad9ecd7df823f3f/notification-service/src/main/java/com/github/orderflow/notification/application/NotificationProcessor.java"><code>NotificationProcessor.java</code></a></li>
+            <li><a href="https://github.com/AndreLopes30/orderflow-platform/blob/fc7ee1ed3b1f4a3f315f8be1dad9ecd7df823f3f/notification-service/src/main/java/com/github/orderflow/notification/event/OrderCreatedEventListener.java"><code>OrderCreatedEventListener.java</code></a></li>
+            <li><a href="https://github.com/AndreLopes30/orderflow-platform/blob/fc7ee1ed3b1f4a3f315f8be1dad9ecd7df823f3f/notification-service/src/test/java/com/github/orderflow/notification/NotificationKafkaIntegrationIT.java"><code>NotificationKafkaIntegrationIT.java</code></a></li>
+          </ul>
+          <div class="case-links"><a href="https://github.com/AndreLopes30/orderflow-platform" data-en="Open repository">Abrir repositório</a><a class="return-link" href="../index.html#projetos" data-en="Back to projects">Voltar aos projetos</a></div>
+        </section>
+      </div>
+    </article>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <a class="brand" href="#topo"><b aria-hidden="true">af<span>.</span></b><span class="brand-text">André Ferreira</span></a>
+      <a href="#topo" data-i18n="back">Voltar ao início</a>
+    </div>
+  </footer>
+</body>
+</html>

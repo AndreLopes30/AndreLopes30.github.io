@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Um serviço que processa movimentações de apostas sem duplicar lançamentos e mantém o histórico de cada carteira." data-content-en="A service that processes wagering transactions without recording them twice and keeps a history for each wallet.">
+  <title>Distributed Wagering Processor — Estudo de caso | André Ferreira</title>
+  <link rel="canonical" href="https://andrelopes30.github.io/projetos/distributed-wagering-processor.html">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Portfólio de André Ferreira">
+  <meta property="og:title" content="Distributed Wagering Processor — Estudo de caso | André Ferreira">
+  <meta property="og:description" content="Um serviço que processa movimentações de apostas sem duplicar lançamentos e mantém o histórico de cada carteira.">
+  <meta property="og:url" content="https://andrelopes30.github.io/projetos/distributed-wagering-processor.html">
+  <meta property="og:image" content="https://andrelopes30.github.io/assets/social.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="André Ferreira — backend, sistemas e integrações.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image:alt" content="André Ferreira — backend, sistemas e integrações.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://andrelopes30.github.io/projetos/distributed-wagering-processor.html",
+        "url": "https://andrelopes30.github.io/projetos/distributed-wagering-processor.html",
+        "name": "Distributed Wagering Processor — Estudo de caso | André Ferreira",
+        "description": "Um serviço que processa movimentações de apostas sem duplicar lançamentos e mantém o histórico de cada carteira.",
+        "inLanguage": "pt-BR",
+        "isPartOf": {
+          "@id": "https://andrelopes30.github.io/#site"
+        },
+        "mainEntity": {
+          "@id": "https://andrelopes30.github.io/projetos/distributed-wagering-processor.html#codigo"
+        }
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "@id": "https://andrelopes30.github.io/projetos/distributed-wagering-processor.html#codigo",
+        "name": "Distributed Wagering Processor",
+        "description": "Um serviço que processa movimentações de apostas sem duplicar lançamentos e mantém o histórico de cada carteira.",
+        "codeRepository": "https://github.com/AndreLopes30/junglegaming-backend-challenge",
+        "author": {
+          "@id": "https://andrelopes30.github.io/#andre",
+          "@type": "Person",
+          "name": "André Ferreira"
+        },
+        "programmingLanguage": "TypeScript"
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script src="../assets/app.js" defer></script>
+</head>
+<body id="topo" data-title-en="Distributed Wagering Processor — Case study | André Ferreira">
+  <a class="skip" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20 15a8.6 8.6 0 0 1-11-11A9 9 0 1 0 20 15z"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  </svg>
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <a href="../index.html" class="brand"><b aria-hidden="true">af<span>.</span></b><span class="brand-text">André Ferreira</span></a>
+      <nav id="nav" aria-label="Menu principal">
+        <a href="../index.html#experiencia" data-i18n="experience">Experiência</a>
+        <a href="../index.html#projetos" data-i18n="projects">Projetos</a>
+        <a href="../index.html#sobre" data-i18n="about">Sobre</a>
+        <a href="../index.html#contato" data-i18n="contact">Contato</a>
+      </nav>
+      <div class="controls" hidden>
+        <button id="language" type="button" aria-label="PT — Switch to English"><svg class="icon" aria-hidden="true"><use href="#globe"/></svg><span>PT</span></button>
+        <button id="theme" type="button" aria-label="Ativar tema escuro"><svg class="icon" aria-hidden="true"><use href="#moon"/></svg></button>
+        <button id="menu-toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg class="icon" aria-hidden="true"><use href="#menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="conteudo" tabindex="-1">
+    <article>
+      <header class="hero case-hero">
+        <div class="wrap">
+          <a class="return-link" href="../index.html#projetos" data-en="Back to projects">Voltar aos projetos</a>
+          <p class="kicker"><i></i><span data-en="Personal project · Case study">Projeto pessoal · Estudo de caso</span></p>
+          <h1>Distributed Wagering Processor</h1>
+          <p class="intro" data-en="A service that processes wagering transactions without recording them twice and keeps a history for each wallet.">Um serviço que processa movimentações de apostas sem duplicar lançamentos e mantém o histórico de cada carteira.</p>
+          <p class="case-stack">NestJS · PostgreSQL · AWS SQS · LocalStack</p>
+          <a class="button primary" href="https://github.com/AndreLopes30/junglegaming-backend-challenge" data-en="View source on GitHub">Ver código no GitHub</a>
+        </div>
+      </header>
+      <div class="wrap case-reading">
+        <nav class="case-index" aria-labelledby="case-index-title">
+          <span class="sr-only" id="case-index-title" data-en="In this case study">Neste estudo de caso</span>
+          <a href="#arquitetura" data-en="Architecture">Arquitetura</a>
+          <a href="#decisoes" data-en="Technical decisions">Decisões técnicas</a>
+          <a href="#evidencias" data-en="Source code">Código-fonte</a>
+        </nav>
+        <section class="case-section">
+          <h2 data-en="The problem">O problema</h2>
+          <p data-en="Two commands can change the same wallet concurrently. A message may also be redelivered after a failure. Applying the debit again would change the balance and make the ledger inconsistent.">Dois comandos podem tentar movimentar a mesma carteira ao mesmo tempo. Uma mensagem também pode ser reentregue após uma falha. Aplicar o débito novamente alteraria o saldo e tornaria o extrato inconsistente.</p>
+        </section>
+        <section class="case-section" id="arquitetura">
+          <h2 data-en="Solution and flow">Solução e fluxo</h2>
+          <div class="architecture">
+            <p data-en="The HTTP API and SQS worker share a processing use case. The repository locks the wallet for writing, and the transaction persists the balance, ledger entry and outbox events. A publisher sends the events to a separate queue. LocalStack provides the queues locally.">A API HTTP e o worker SQS reutilizam o caso de uso de processamento. O repositório bloqueia a carteira para escrita e a transação persiste o saldo, o lançamento e os eventos na Outbox. Um publicador envia os eventos para uma fila separada. O ambiente local reproduz as filas com LocalStack.</p>
+            <svg role="img" aria-labelledby="flow-title" aria-describedby="flow-desc" focusable="false" viewBox="0 0 260 264" class="flow-chart">
+              <title id="flow-title" data-en="Wallet transaction processing flow">Fluxo de processamento da carteira</title>
+              <desc id="flow-desc" data-en="HTTP and SQS trigger the same use case. Processing writes to PostgreSQL and the publisher sends outbox events to a separate SQS queue.">HTTP e SQS acionam o mesmo caso de uso. O processamento grava no PostgreSQL e o publicador envia os eventos da Outbox a uma fila SQS separada.</desc>
+              <rect x="12" y="5" width="236" height="36" rx="4"/>
+              <text x="130" y="28">HTTP / SQS</text>
+              <path d="M130 42v14m-4-4 4 4 4-4"/>
+              <rect x="12" y="59" width="236" height="36" rx="4"/>
+              <text x="130" y="82">ProcessWagerTransaction</text>
+              <path d="M130 96v14m-4-4 4 4 4-4"/>
+              <rect x="12" y="113" width="236" height="36" rx="4"/>
+              <text x="130" y="136">PostgreSQL / outbox</text>
+              <path d="M130 150v14m-4-4 4 4 4-4"/>
+              <rect x="12" y="167" width="236" height="36" rx="4"/>
+              <text x="130" y="190">SQS Outbox Publisher</text>
+              <path d="M130 204v14m-4-4 4 4 4-4"/>
+              <rect x="12" y="221" width="236" height="36" rx="4"/>
+              <text x="130" y="244">SQS / wager-events</text>
+            </svg>
+          </div>
+        </section>
+        <section class="case-section" id="decisoes">
+          <h2 data-en="Technical decisions">Decisões técnicas</h2>
+          <p data-en="An inbox identifies previously handled messages. The consumer acknowledges a message after the transaction. On infrastructure failure it adjusts the visibility timeout for another attempt. The queue’s redrive policy moves repeatedly failing messages to a dead-letter queue. A PostgreSQL trigger prevents ledger updates and deletes.">A Inbox identifica mensagens já tratadas. O consumidor confirma a mensagem após a transação. Em caso de falha de infraestrutura, ajusta o tempo de visibilidade para uma nova tentativa. A política de redirecionamento da fila envia mensagens persistentes para a DLQ. No PostgreSQL, um trigger impede alterações e exclusões no ledger.</p>
+        </section>
+        <section class="case-section">
+          <h2 data-en="Test strategy">Estratégia de testes</h2>
+          <p data-en="The Bun suite includes domain tests and integration tests with PostgreSQL and LocalStack. Dedicated scenarios exercise concurrency across processes, SQS command consumption and outbox publishing.">A suíte Bun inclui testes de domínio e de integração com PostgreSQL e LocalStack. Há cenários específicos para concorrência entre processos, consumo de comandos SQS e publicação da Outbox.</p>
+        </section>
+        <section class="case-section">
+          <h2 data-en="Implementation boundaries">Limites da implementação</h2>
+          <p data-en="External authentication is an extension point in the challenge. The current guard allows requests through.">A autenticação externa ficou como ponto de extensão do desafio. O guard atual permite a passagem das requisições.</p>
+        </section>
+        <section class="case-section" id="evidencias">
+          <h2 data-en="Source evidence">Evidências no código</h2>
+          <ul class="source-list">
+            <li><a href="https://github.com/AndreLopes30/junglegaming-backend-challenge/blob/a990eed70c81a3ccebf247c7dd71d3515c142ec1/src/application/process-wager-transaction/process-wager-transaction.use-case.ts"><code>process-wager-transaction.use-case.ts</code></a></li>
+            <li><a href="https://github.com/AndreLopes30/junglegaming-backend-challenge/blob/a990eed70c81a3ccebf247c7dd71d3515c142ec1/src/application/process-wager-transaction/wager-transaction-message.handler.ts"><code>wager-transaction-message.handler.ts</code></a></li>
+            <li><a href="https://github.com/AndreLopes30/junglegaming-backend-challenge/blob/a990eed70c81a3ccebf247c7dd71d3515c142ec1/src/infrastructure/persistence/repositories/wallet.repository.ts"><code>wallet.repository.ts</code></a></li>
+            <li><a href="https://github.com/AndreLopes30/junglegaming-backend-challenge/blob/a990eed70c81a3ccebf247c7dd71d3515c142ec1/src/infrastructure/database/migrations/Migration20260817000000.ts"><code>Migration20260817000000.ts</code></a></li>
+            <li><a href="https://github.com/AndreLopes30/junglegaming-backend-challenge/blob/a990eed70c81a3ccebf247c7dd71d3515c142ec1/docker/localstack/init-queues.sh"><code>docker/localstack/init-queues.sh</code></a></li>
+            <li><a href="https://github.com/AndreLopes30/junglegaming-backend-challenge/blob/a990eed70c81a3ccebf247c7dd71d3515c142ec1/test/integration/multi-process-concurrency.test.ts"><code>multi-process-concurrency.test.ts</code></a></li>
+          </ul>
+          <div class="case-links"><a href="https://github.com/AndreLopes30/junglegaming-backend-challenge" data-en="Open repository">Abrir repositório</a><a class="return-link" href="../index.html#projetos" data-en="Back to projects">Voltar aos projetos</a></div>
+        </section>
+      </div>
+    </article>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <a class="brand" href="#topo"><b aria-hidden="true">af<span>.</span></b><span class="brand-text">André Ferreira</span></a>
+      <a href="#topo" data-i18n="back">Voltar ao início</a>
+    </div>
+  </footer>
+</body>
+</html>
